@@ -1,7 +1,7 @@
 # The cloud server (cloud.diaryo.javiermateo.dev): PocketBase with diaryo's schema and
 # rules from this repository (cloud/), applied when it starts. The data lives in
 # /pb/pb_data, which must be a persistent volume.
-FROM alpine:3.24
+FROM alpine:3.25
 ARG PB_VERSION=0.40.6
 # The release's checksum (its checksums.txt): a download that isn't that one stops the
 # build.
